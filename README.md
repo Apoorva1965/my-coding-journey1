@@ -17,3 +17,4 @@ Hi, I'm Apoorva, a student preparing for placements.
    - [x] Week 2: if/else and loops
    - [x] Week 3: lists, strings, functions
    - [x] Week 4: searching and sorting
+   - [x] week 5: Stack ADT
